@@ -2,6 +2,14 @@
 
 This repository contains my daily coding practice, assignments, and problem-solving solutions completed as part of the **Capgemini Last Semester Engagement Program 2027 – Bridglabz Training**.
 
+
+## Trainee Details
+
+- **Name:** Shreyash Rohidas Kedari
+- **Superset ID:** 6767563
+- **Personal Email:** shreyash.kedari02@gmail.com
+- **Student Email:** 23510492.dit@dypvp.edu.in
+
 ## Training Progress
 
 The repository follows a date-wise branch structure to maintain organized daily submissions and track my learning progress.
