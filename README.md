@@ -1,6 +1,6 @@
 # Bridglabz Training Online
 
-This repository contains my daily coding practice, assignments, and problem-solving solutions completed as part of the **Capgemini Last Semester Engagement Program 2027 – Bridglabz Training**.
+This repository contains my daily coding practice, assignments, and problem-solving solutions completed as part of the **Capgemini Bridglabz Training Program.**.
 
 
 ## Trainee Details
